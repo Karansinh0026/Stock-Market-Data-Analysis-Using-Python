@@ -1,0 +1,100 @@
+# Stock Market Analysis Tool
+
+This is a command-line tool for analyzing stock market data using Python. It allows you to fetch historical stock data, view statistics, plot price and volume graphs, and keep track of recently analyzed stocks.
+
+## Features
+
+- Fetch historical data for any stock ticker using Yahoo Finance
+- View basic statistics (latest close, 52-week high/low, average volume, etc.)
+- Plot graphs for:
+  - Closing price
+  - Moving averages (20-day and 50-day)
+  - Trading volume
+  - Combined analysis
+- Maintain a stack of the 5 most recently analyzed stocks for quick access
+- User-friendly menu-driven interface
+
+## Requirements
+
+- Python 3.x
+- [yfinance](https://pypi.org/project/yfinance/)
+- [matplotlib](https://matplotlib.org/)
+- [numpy](https://numpy.org/)
+
+Install dependencies with:
+
+```sh
+pip install yfinance matplotlib numpy
+```
+
+## Usage
+
+Run the script:
+
+```sh
+python StockMarket.py
+```
+
+### Main Menu
+
+1. **Analyze a Stock**: Enter a stock ticker (e.g., AAPL, MSFT) and the number of days of historical data to fetch.
+2. **Quit**: Exit the program.
+
+### Analysis Options
+
+After fetching data for a stock, you can:
+
+1. **Basic Statistics**: View company name, latest closing price, 52-week high/low, average volume, and latest date.
+2. **Graph of Close Price**: Plot the closing price over time.
+3. **Graph of Moving Average**: Plot 20-day and 50-day moving averages.
+4. **Complete Analysis**: Plot closing price and both moving averages together.
+5. **Graph of Trading Volume**: Plot trading volume over time.
+6. **Change Stock**: Go back to select a different stock.
+7. **View Recent Stocks**: See and select from the 5 most recently analyzed stocks.
+
+## Example
+
+```
+==================================================
+Stock Analysis Tool
+==================================================
+1. Analyze a Stock
+2. Quit
+==================================================
+Enter Your Choice: 1
+==================================================
+Enter Stock Ticker Symbol (e.g., AAPL, MSFT) or "QUIT" to return
+==================================================
+Enter your choice: AAPL
+==================================================
+Enter the number of Days Whose data You Want
+==================================================
+Enter the No of Days: 90
+Fetching the Data for  AAPL ...
+Data Fetched Successfully
+--------------------------------------------------
+Analysis Options
+--------------------------------------------------
+1. Basic Statistics
+2. Graph of Close Price
+3. Graph of Moving Average
+4. Complete Analysis
+5. Graph of Trading Volume
+6. Change Stock
+7. View Recent Stocks
+--------------------------------------------------
+Enter your Choice: 1
+--------------------------------------------------
+Company Name:  Apple Inc.
+Latest Closing Price:  175.64
+52 Week High:  182.94
+52 Week Low:  129.04
+Average Volume:  74839200.0
+Latest Date: 2024-06-07
+--------------------------------------------------
+```
+
+## Notes
+
+- Ensure you have an active internet connection to fetch data from Yahoo Finance.
+- The tool only keeps the 5 most recent stocks in memory
